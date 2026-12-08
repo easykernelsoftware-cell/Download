@@ -141,7 +141,9 @@
   </ul>
 
   <h3>5. 암호화</h3>
-  <p>암호화한 파일과 보관함은 사용자의 비밀번호로 기기 안에서 보호됩니다. <strong>개발자는 파일이나 비밀번호를 복구할 수 없으며, 비밀번호를 잊으면 데이터를 되돌릴 수 없습니다.</strong></p>
+  <p>파일 암호화는 기기 안에서 AES-256으로 이루어지며 파일 이름도 함께 암호화됩니다. 암호화 키는 사용자가 등록한 관리자 PIN 또는 패턴(설정에 따라 별도 암호를 추가)에서 만들어집니다. 관리자 PIN/패턴은 원문이 아닌 해시와 salt 값으로만 기기에 저장됩니다.</p>
+  <p>지문·얼굴 로그인을 켜면 PIN/패턴이 Android Keystore 키로 암호화되어 기기에 저장되며, 강한 생체 인증을 통과해야만 사용할 수 있습니다. 생체 정보 자체는 Android가 처리하고 앱과 개발자는 접근하지 않습니다.</p>
+  <p><strong>개발자는 파일이나 PIN/패턴/암호를 복구할 수 없으며, 잊으면 암호화한 데이터를 되돌릴 수 없습니다.</strong> 짧은 PIN은 추측되기 쉬우므로 충분히 긴 PIN 또는 별도 암호 사용을 권장합니다.</p>
 
   <h3>6. 제3자 제공, 판매, 보관</h3>
   <ul>
@@ -198,7 +200,9 @@
   </ul>
 
   <h3>5. Encryption</h3>
-  <p>Encrypted files and the vault are protected on your device with your password. <strong>The developer cannot recover your files or password. If you forget the password, the data cannot be restored.</strong></p>
+  <p>File encryption happens on your device using AES-256, and file names are encrypted too. The encryption key is derived from the administrator PIN or pattern you register (optionally combined with a separate password, depending on your setting). The administrator PIN/pattern is stored on the device only as a salted hash, not in plain text.</p>
+  <p>If you enable fingerprint or face unlock, your PIN/pattern is stored encrypted with an Android Keystore key that can only be used after strong biometric authentication. Biometric data itself is handled by Android; neither the app nor the developer can access it.</p>
+  <p><strong>The developer cannot recover your files or your PIN, pattern, or password. If you forget it, the encrypted data cannot be restored.</strong> Short PINs are easier to guess, so a longer PIN or a separate password is recommended.</p>
 
   <h3>6. Sharing, selling, and retention</h3>
   <ul>
