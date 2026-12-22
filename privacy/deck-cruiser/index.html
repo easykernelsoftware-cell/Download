@@ -111,17 +111,18 @@
   <ul>
     <li><strong>기기 내 저장 데이터:</strong> 스테이지 진행도와 별 기록, 무한 스테이지 최고 기록, 광석·보석 보유량, 무기·카드·모듈과 덱 구성, 설정, 상점 상태(무료 보급 상자 사용 횟수, 한정 상품 기간 등), 인앱 상품 구매 및 이용 권한, 상품 중복 지급을 막기 위한 구매 토큰이 사용자의 기기에만 저장됩니다. 이 데이터는 개발자 서버나 클라우드로 전송되지 않으며, 앱을 삭제하면 함께 삭제됩니다.</li>
     <li><strong>광고 정보(Google AdMob):</strong> 앱은 Google AdMob으로 보상형 광고(사용자가 원할 때 시청)와 전면 광고를 표시합니다. 이를 위해 Google이 광고 ID, IP 주소 기반의 대략적 위치, 기기 및 앱 정보(기기 모델, OS·앱 버전), 광고 상호작용 및 진단 정보를 수집·사용할 수 있습니다. 광고 제공, 광고 성과 측정, 사기 방지, 서비스 개선에 쓰입니다. 개발자는 이 정보를 직접 수집하거나 저장하지 않습니다.</li>
-    <li><strong>결제(Google Play 결제):</strong> 인앱 구매는 Google Play가 처리합니다. 결제 수단 정보는 Google이 처리하며 개발자에게 제공되지 않습니다. 앱은 기기 안에서 Google이 서명한 구매 영수증을 확인하고, 구매 토큰을 사용해 상품 중복 지급을 막습니다.</li>
+    <li><strong>결제(Google Play 결제, Unity In-App Purchasing):</strong> 인앱 구매는 Google Play가 처리하며, 앱은 Unity In-App Purchasing을 통해 Google Play 결제와 연동합니다. 이 과정에서 Unity가 구매 처리에 필요한 기기·설치 식별 정보와 구매 이벤트를 처리할 수 있습니다. 결제 수단 정보는 Google이 처리하며 개발자에게 제공되지 않습니다. 앱은 기기 안에서 Google이 서명한 구매 영수증을 확인하고, 구매 토큰을 사용해 상품 중복 지급을 막습니다.</li>
   </ul>
 
   <h3>2. 이용 목적</h3>
-  <p>광고 표시 및 성과 측정(Google AdMob), 인앱 구매 처리·확인 및 복원(Google Play), 게임 진행 상황 저장(기기).</p>
+  <p>광고 표시 및 성과 측정(Google AdMob), 인앱 구매 처리·확인 및 복원(Google Play, Unity In-App Purchasing), 게임 진행 상황 저장(기기).</p>
 
   <h3>3. 제3자 제공</h3>
   <p>
-    광고 정보는 광고 표시를 위해 Google AdMob에서 처리하며, 결제는 Google Play에서 처리합니다. 처리 방식은
-    <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a> 및
-    <a href="https://policies.google.com/technologies/partner-sites">Google이 파트너 사이트나 앱의 정보를 사용하는 방법</a>을 따릅니다.
+    광고 정보는 광고 표시를 위해 Google AdMob에서 처리하며, 결제는 Google Play와 Unity Technologies(Unity In-App Purchasing)에서 처리합니다. 처리 방식은
+    <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>,
+    <a href="https://policies.google.com/technologies/partner-sites">Google이 파트너 사이트나 앱의 정보를 사용하는 방법</a> 및
+    <a href="https://unity.com/legal/privacy-policy">Unity 개인정보처리방침</a>을 따릅니다.
     개인정보를 판매하지 않으며 그 외 제3자에게 제공하지 않습니다.
   </p>
 
@@ -152,17 +153,18 @@
   <ul>
     <li><strong>Data stored on your device:</strong> stage progress and star results, your best endless-stage time, ore and gem balances, weapons, cards, modules and deck setups, settings, shop state (free supply crates used, limited-offer window and similar), in-app purchase and entitlement status, and purchase tokens used to prevent duplicate grants are stored only on your device. This data is not sent to the developer's servers or any cloud service, and uninstalling the app removes it.</li>
     <li><strong>Advertising (Google AdMob):</strong> the app shows rewarded ads (only when you choose to watch one) and interstitial ads through Google AdMob. Google may collect and use your advertising ID, approximate location derived from your IP address, device and app information (device model, OS and app version), and ad interaction and diagnostic data to serve and measure ads, prevent fraud and improve its services. The developer does not collect or store this data.</li>
-    <li><strong>Purchases (Google Play Billing):</strong> in-app purchases are processed by Google Play. Payment details are handled by Google and are not shared with the developer. The app checks Google-signed purchase receipts on the device and uses purchase tokens to prevent duplicate grants.</li>
+    <li><strong>Purchases (Google Play Billing, Unity In-App Purchasing):</strong> in-app purchases are processed by Google Play, and the app connects to Google Play Billing through Unity In-App Purchasing. Unity may process device or installation identifiers and purchase events needed to handle purchases. Payment details are handled by Google and are not shared with the developer. The app checks Google-signed purchase receipts on the device and uses purchase tokens to prevent duplicate grants.</li>
   </ul>
 
   <h3>2. How we use information</h3>
-  <p>To show and measure ads (Google AdMob), to process, verify and restore in-app purchases (Google Play), and to save game progress (on your device).</p>
+  <p>To show and measure ads (Google AdMob), to process, verify and restore in-app purchases (Google Play, Unity In-App Purchasing), and to save game progress (on your device).</p>
 
   <h3>3. Sharing</h3>
   <p>
-    Google AdMob processes advertising data to show ads, and Google Play processes purchases. See
-    <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and
-    <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.
+    Google AdMob processes advertising data to show ads, and Google Play and Unity Technologies (Unity In-App Purchasing) process purchases. See
+    <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>,
+    <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and
+    <a href="https://unity.com/legal/privacy-policy">Unity's Privacy Policy</a>.
     We do not sell personal information and do not share it with anyone else.
   </p>
 
