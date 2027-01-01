@@ -100,7 +100,7 @@
 <main>
 
   <h1>Foldiway — 개인정보처리방침 / Privacy Policy</h1>
-  <p class="updated">시행일 / Effective date: 2026-12-08 · 개발자 / Developer: 이지커널소프트웨어 (Software EasyKernel) · 문의 / Contact: <a href="mailto:easykernelsoftware@gmail.com">easykernelsoftware@gmail.com</a></p>
+  <p class="updated">시행일 / Effective date: 2027-01-01 · 개발자 / Developer: 이지커널소프트웨어 (Software EasyKernel) · 문의 / Contact: <a href="mailto:easykernelsoftware@gmail.com">easykernelsoftware@gmail.com</a></p>
 
   <h2>한국어</h2>
 
@@ -116,6 +116,7 @@
     <tr><td>기기 저장소의 파일과 폴더</td><td>탐색, 복사, 이동, 삭제, 검색(파일 본문 포함), 압축·해제, 미리보기, 암호화, 인쇄</td><td>기기 안. 사용자가 전송을 시작하지 않는 한 앱이 업로드하지 않습니다.</td></tr>
     <tr><td>네트워크 저장소 연결 정보(주소, 사용자 이름, 비밀번호)</td><td>사용자가 추가한 SMB, FTP, SFTP 서버에 연결</td><td>기기 안. 비밀번호는 Android Keystore 키로 암호화해 저장합니다.</td></tr>
     <tr><td>Wi‑Fi 이름, 주변 Wi‑Fi 네트워크와 프린터</td><td>현재 네트워크 표시, 네트워크 선택, Wi‑Fi 프린터 검색</td><td>기기 안에서만 사용합니다. 저장하거나 개발자에게 전송하지 않습니다.</td></tr>
+    <tr><td>선택한 프린터(이름, 모델)와 인쇄 옵션</td><td>다음 인쇄 때 마지막 프린터와 옵션 다시 선택</td><td>기기 안. 앱을 삭제하거나 저장공간을 지우면 사라지며 Android 백업에 포함되지 않습니다.</td></tr>
     <tr><td>설정, 즐겨찾기, 저장된 검색, 백업 작업, 휴지통</td><td>사용자의 선택 기억</td><td>기기 안</td></tr>
     <tr><td>Foldiway PRO 구매 여부</td><td>PRO 기능 잠금 해제</td><td>Google Play 결제가 처리합니다. 결제 수단 정보는 개발자에게 제공되지 않습니다.</td></tr>
   </table></div>
@@ -134,7 +135,7 @@
   <h3>4. 외부와 통신하는 기능</h3>
   <ul>
     <li><strong>SMB, FTP, SFTP 서버:</strong> 사용자가 입력한 서버에만 연결하며 데이터는 기기와 해당 서버 사이에서 직접 오갑니다. FTP는 프로토콜상 암호화되지 않으므로 가능하면 SFTP를 사용하세요.</li>
-    <li><strong>Wi‑Fi 파일 전송:</strong> 기기에 작은 웹 서버를 열어 같은 네트워크의 브라우저가 파일을 올리고 내려받게 합니다. 앱에 표시되는 PIN이 있어야 접근할 수 있으며, 전송을 끝내면 서버가 닫힙니다. 데이터는 개발자의 서버를 거치지 않습니다.</li>
+    <li><strong>Wi‑Fi 파일 전송:</strong> 기기에 작은 웹 서버를 열어 같은 네트워크의 브라우저가 파일을 올리고 내려받게 합니다. 앱에 표시되는 PIN이 있어야 접근할 수 있습니다. 연결은 암호화되지 않은 HTTP를 사용하므로 같은 네트워크의 다른 사람이 파일과 PIN을 볼 수 있습니다. 신뢰하는 네트워크에서만 사용하세요. 전송을 끝내면 서버가 닫힙니다. 데이터는 개발자의 서버를 거치지 않습니다.</li>
     <li><strong>Wi‑Fi 인쇄:</strong> 선택한 프린터로 로컬 네트워크 또는 Android 인쇄 시스템을 통해 직접 보냅니다.</li>
     <li><strong>폴더 백업:</strong> 사용자가 고른 폴더를 사용자가 고른 SMB 대상으로 사용자가 정한 일정에 복사합니다.</li>
     <li><strong>Google Play 결제:</strong> PRO는 일회성 구매이며 Google Play가 처리합니다. Google의 처리 방식은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 따릅니다.</li>
@@ -175,6 +176,7 @@
     <tr><td>Files and folders on device storage</td><td>Browse, copy, move, delete, search (including text inside files), compress/extract, preview, encrypt, print</td><td>On your device. The app does not upload them unless you start a transfer.</td></tr>
     <tr><td>Network storage connections (address, user name, password)</td><td>Connect to the SMB, FTP, or SFTP servers you add</td><td>On your device. Passwords are encrypted with a key in the Android Keystore.</td></tr>
     <tr><td>Wi‑Fi network name, nearby Wi‑Fi networks and printers</td><td>Show the current network, let you pick a network, find Wi‑Fi printers</td><td>Used on the device only. Not stored or sent to the developer.</td></tr>
+    <tr><td>Printers you select (name and model) and their print options</td><td>Reselect your last printer and its options next time</td><td>On your device, until you uninstall the app or clear its storage. Not included in Android backup.</td></tr>
     <tr><td>Settings, favorites, saved searches, backup jobs, trash</td><td>Remember your choices</td><td>On your device</td></tr>
     <tr><td>Foldiway PRO purchase status</td><td>Unlock PRO features</td><td>Handled by Google Play Billing. The developer does not receive your payment details.</td></tr>
   </table></div>
@@ -193,7 +195,7 @@
   <h3>4. Features that connect to other services</h3>
   <ul>
     <li><strong>SMB, FTP, SFTP servers:</strong> the app connects only to servers you enter. Data goes directly between your device and that server. FTP is not encrypted by the protocol; use SFTP where possible.</li>
-    <li><strong>Wi‑Fi file transfer:</strong> the app starts a small web server on your device so a browser on the same network can upload and download files. Access requires a PIN shown in the app, and the server closes when you stop the transfer. Data does not pass through any server of the developer.</li>
+    <li><strong>Wi‑Fi file transfer:</strong> the app starts a small web server on your device so a browser on the same network can upload and download files. Access requires a PIN shown in the app. The connection uses HTTP, which is not encrypted: files and the PIN could be seen by others on the same network, so use it only on a network you trust. The server closes when you stop the transfer. Data does not pass through any server of the developer.</li>
     <li><strong>Wi‑Fi printing:</strong> documents are sent directly to the printer you select over your local network or through the Android print system.</li>
     <li><strong>Folder backup:</strong> copies a folder you choose to an SMB destination you choose, on a schedule you set.</li>
     <li><strong>Google Play Billing:</strong> PRO is a one-time purchase processed by Google Play. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> for how Google handles purchase data.</li>
